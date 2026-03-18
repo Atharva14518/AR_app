@@ -1,0 +1,38 @@
+name: ar_core
+description: "CarbonTrace AR Module — Location-Based AR for carbon credit visualization"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.4.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # AR Core packages
+  camera: ^0.10.5+9
+  geolocator: ^10.1.0
+  flutter_compass: ^0.8.1
+  sensors_plus: ^4.0.2
+  latlong2: ^0.9.0
+
+  # Networking & State
+  http: ^1.2.1
+  provider: ^6.1.2
+  shared_preferences: ^2.2.3
+
+  # UI
+  fl_chart: ^0.68.0
+  permission_handler: ^11.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
